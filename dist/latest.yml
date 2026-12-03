@@ -1,8 +1,8 @@
-version: 0.5.37
+version: 0.5.38
 files:
-  - url: BlendiAppV5-Setup-0.5.37.exe
-    sha512: pdO5SPR1bLaax+1mvj2kfxMJlx7wmJu+fxYiKUDyO/XrfEE316oV0dndoWP1tkwVxiT+8xzZpU31wJ+c8ylRXw==
-    size: 101790203
-path: BlendiAppV5-Setup-0.5.37.exe
-sha512: pdO5SPR1bLaax+1mvj2kfxMJlx7wmJu+fxYiKUDyO/XrfEE316oV0dndoWP1tkwVxiT+8xzZpU31wJ+c8ylRXw==
-releaseDate: '2026-11-24T14:25:50.614Z'
+  - url: BlendiAppV5-Setup-0.5.38.exe
+    sha512: uR5OeG32U2Lwudgx10nlj6k+yLdqXbvQUMUaYH4Gm7kiOm3OBw9sPYbkb58v+S0NrJ1/QZNLRpF4cpPy7qwtwg==
+    size: 101808437
+path: BlendiAppV5-Setup-0.5.38.exe
+sha512: uR5OeG32U2Lwudgx10nlj6k+yLdqXbvQUMUaYH4Gm7kiOm3OBw9sPYbkb58v+S0NrJ1/QZNLRpF4cpPy7qwtwg==
+releaseDate: '2026-12-03T14:45:14.775Z'
