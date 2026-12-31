@@ -1,8 +1,8 @@
-version: 0.5.42
+version: 1.0.0
 files:
-  - url: BlendiAppV5-Setup-0.5.42.exe
-    sha512: uPrCYIkCAjR0xflNJzwg747KfQ3s4wkZLNoK2mb/BKmXJEPH/cAZmitpnCVODV6BCbj0V89ozfC4oArq8O7PtA==
-    size: 101818455
-path: BlendiAppV5-Setup-0.5.42.exe
-sha512: uPrCYIkCAjR0xflNJzwg747KfQ3s4wkZLNoK2mb/BKmXJEPH/cAZmitpnCVODV6BCbj0V89ozfC4oArq8O7PtA==
-releaseDate: '2026-12-17T11:31:49.402Z'
+  - url: BlendiAppV5-Setup-1.0.0.exe
+    sha512: /SPYbtNlXK9BBMnIuk0qFyN0uVW4hckBlyguAkfnSsIr8npwroMLZMIq32yFUBNxkaTxnJAuVabisJ+uyRw0aw==
+    size: 101822018
+path: BlendiAppV5-Setup-1.0.0.exe
+sha512: /SPYbtNlXK9BBMnIuk0qFyN0uVW4hckBlyguAkfnSsIr8npwroMLZMIq32yFUBNxkaTxnJAuVabisJ+uyRw0aw==
+releaseDate: '2026-12-31T08:47:58.896Z'
